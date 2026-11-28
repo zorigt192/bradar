@@ -1,0 +1,6 @@
+{
+  "name": "StrataDB",
+  "description": "Unified 7-database platform spanning User, Knowledge, Memory, Business, Financial, Language, and Vector databases for semantic search and long-term context storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
